@@ -3,100 +3,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Elio Hanna - Technical Project Lead & Software Engineer">
+
+    <!-- Primary Meta Tags -->
     <title>Elio Hanna | Technical Project Lead & Software Engineer</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <meta name="title" content="Elio Hanna | Technical Project Lead & Software Engineer">
+    <meta name="description" content="Elio Hanna - Technical Project Lead & Software Engineer with 4+ years of experience in software development, AI/ML, and project management. Based in Lebanon.">
+    <meta name="keywords" content="Elio Hanna, Technical Project Lead, Software Engineer, Python, Machine Learning, Computer Vision, Lebanon">
+    <meta name="author" content="Elio Hanna">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#3b82f6">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://elio-hanna.github.io/">
+    <meta property="og:title" content="Elio Hanna | Technical Project Lead & Software Engineer">
+    <meta property="og:description" content="Technical Project Lead & Software Engineer with 4+ years of experience in software development, AI/ML, and project management.">
+    <meta property="og:image" content="https://elio-hanna.github.io/images/og-image.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://elio-hanna.github.io/">
+    <meta property="twitter:title" content="Elio Hanna | Technical Project Lead & Software Engineer">
+    <meta property="twitter:description" content="Technical Project Lead & Software Engineer with 4+ years of experience in software development, AI/ML, and project management.">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://elio-hanna.github.io/">
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+
+    <!-- Google Fonts - Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Elio Hanna",
+        "jobTitle": "Technical Project Lead & Software Engineer",
+        "url": "https://elio-hanna.github.io/",
+        "sameAs": [
+            "https://linkedin.com/in/elio-hanna",
+            "https://github.com/Elio-hanna"
+        ],
+        "email": "eliohanna2017@outlook.com",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "Lebanon"
+        },
+        "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Antonine University"
+        },
+        "knowsAbout": ["Software Engineering", "Project Management", "Machine Learning", "Computer Vision", "Python", "Agile"],
+        "worksFor": {
+            "@type": "Organization",
+            "name": "inmind.ai"
+        }
+    }
+    </script>
+
+    <!-- Accessibility: Skip link styles inline for immediate availability -->
+    <style>
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--primary, #3b82f6);
+            color: white;
+            padding: 8px 16px;
+            z-index: 10000;
+            transition: top 0.3s;
+            border-radius: 0 0 8px 0;
+        }
+        .skip-link:focus {
+            top: 0;
+        }
+        .visually-hidden {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">EH</div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
+    <!-- Skip Navigation Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+        <nav role="navigation" aria-label="Main navigation">
+            <a href="#hero" class="logo" aria-label="Elio Hanna - Home">EH</a>
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="#about" role="menuitem">About</a></li>
+                <li role="none"><a href="#experience" role="menuitem">Experience</a></li>
+                <li role="none"><a href="#skills" role="menuitem">Skills</a></li>
+                <li role="none"><a href="#education" role="menuitem">Education</a></li>
+                <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
             </ul>
-            <button class="mobile-menu-btn" aria-label="Toggle menu">
-                <i class="fas fa-bars"></i>
-            </button>
+            <div class="nav-right">
+                <button class="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                    <i class="fas fa-sun" aria-hidden="true"></i>
+                </button>
+                <button
+                    class="mobile-menu-btn"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mobile-nav"
+                >
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
         </nav>
     </header>
 
-    <main>
+    <main id="main-content" role="main">
         <!-- Hero Section -->
-        <section id="hero">
+        <section id="hero" aria-labelledby="hero-heading">
+            <!-- Animated Background Shapes -->
+            <div class="hero-bg-shapes" aria-hidden="true">
+                <div class="hero-shape hero-shape-1"></div>
+                <div class="hero-shape hero-shape-2"></div>
+                <div class="hero-shape hero-shape-3"></div>
+            </div>
+
             <div class="hero-content">
                 <p class="hero-greeting">Hello, I'm</p>
-                <h1>Elio Hanna</h1>
+                <h1 id="hero-heading">Elio Hanna</h1>
                 <p class="hero-title">Technical Project Lead & Software Engineer</p>
-                <p class="hero-location"><i class="fas fa-map-marker-alt"></i> Lebanon</p>
+                <p class="hero-location">
+                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                    <span>Lebanon</span>
+                </p>
                 <div class="hero-cta">
-                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                    <a href="CV/Elio_Hanna_CV.pdf" class="btn btn-secondary" download>Download CV</a>
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                        Get In Touch
+                    </a>
+                    <a href="CV/Elio_Hanna_CV.pdf" class="btn btn-secondary" download aria-label="Download CV as PDF">
+                        <i class="fas fa-download" aria-hidden="true"></i>
+                        Download CV
+                    </a>
                 </div>
-                <div class="hero-social">
-                    <a href="https://linkedin.com/in/elio-hanna" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/Elio-hanna" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="mailto:eliohanna2017@outlook.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                </div>
+                <nav class="hero-social" aria-label="Social media links">
+                    <a href="https://linkedin.com/in/elio-hanna" target="_blank" rel="noopener noreferrer" aria-label="Visit Elio Hanna's LinkedIn profile (opens in new tab)">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://github.com/Elio-hanna" target="_blank" rel="noopener noreferrer" aria-label="Visit Elio Hanna's GitHub profile (opens in new tab)">
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a href="mailto:eliohanna2017@outlook.com" aria-label="Send email to Elio Hanna">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                    </a>
+                </nav>
             </div>
-            <div class="scroll-indicator">
+            <div class="scroll-indicator" aria-hidden="true">
+                <span>Scroll</span>
                 <i class="fas fa-chevron-down"></i>
             </div>
         </section>
 
         <!-- About Section -->
-        <section id="about">
-            <h2>About Me</h2>
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
             <div class="about-content">
                 <div class="about-text">
                     <p>Technical Project Lead with a strong background in software engineering and system design. Experienced in translating business needs into technical solutions by working closely with stakeholders and cross-functional teams in Agile environments.</p>
                     <p>Known for a structured, detail-oriented approach, strong communication skills, and consistent delivery of high-quality outcomes within defined timelines. Seeking to contribute to value-driven initiatives while continuing to grow in a business- and product-focused role.</p>
-                    <div class="about-highlights">
-                        <div class="highlight">
+                    <div class="about-highlights" role="list" aria-label="Key statistics">
+                        <div class="highlight" role="listitem">
                             <span class="highlight-number">4+</span>
                             <span class="highlight-label">Years Experience</span>
+                            <span class="visually-hidden">4 plus years of experience</span>
                         </div>
-                        <div class="highlight">
+                        <div class="highlight" role="listitem">
                             <span class="highlight-number">3</span>
                             <span class="highlight-label">Companies</span>
+                            <span class="visually-hidden">Worked at 3 companies</span>
                         </div>
-                        <div class="highlight">
+                        <div class="highlight" role="listitem">
                             <span class="highlight-number">3</span>
                             <span class="highlight-label">Languages</span>
+                            <span class="visually-hidden">Speaks 3 languages</span>
                         </div>
                     </div>
                 </div>
-                <div class="about-expertise">
-                    <h3>Areas of Expertise</h3>
-                    <ul>
-                        <li><i class="fas fa-check"></i> Stakeholder Communication & Alignment</li>
-                        <li><i class="fas fa-check"></i> Requirements Analysis & Attention to Detail</li>
-                        <li><i class="fas fa-check"></i> Leadership & Cross-Functional Collaboration</li>
-                        <li><i class="fas fa-check"></i> Structured Problem Solving & Analytical Thinking</li>
-                        <li><i class="fas fa-check"></i> Time Management & Delivery Focus</li>
-                        <li><i class="fas fa-check"></i> Client Orientation & Relationship Management</li>
+                <aside class="about-expertise" aria-labelledby="expertise-heading">
+                    <h3 id="expertise-heading">Areas of Expertise</h3>
+                    <ul role="list">
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Stakeholder Communication & Alignment</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Requirements Analysis & Attention to Detail</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Leadership & Cross-Functional Collaboration</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Structured Problem Solving & Analytical Thinking</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Time Management & Delivery Focus</li>
+                        <li><i class="fas fa-check" aria-hidden="true"></i> Client Orientation & Relationship Management</li>
                     </ul>
-                </div>
+                </aside>
             </div>
         </section>
 
         <!-- Experience Section -->
-        <section id="experience">
-            <h2>Work Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
+        <section id="experience" aria-labelledby="experience-heading">
+            <h2 id="experience-heading">Work Experience</h2>
+            <div class="timeline" role="list" aria-label="Work experience timeline">
+                <article class="timeline-item" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true"></div>
                     <div class="timeline-content">
-                        <div class="timeline-header">
+                        <header class="timeline-header">
                             <h3>Technical Project Lead</h3>
                             <span class="company">inmind.ai</span>
-                            <span class="date"><i class="fas fa-calendar"></i> Jan 2025 - Present</span>
-                            <span class="location"><i class="fas fa-map-marker-alt"></i> Lebanon</span>
-                        </div>
+                            <span class="date">
+                                <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                                <time datetime="2025-01">Jan 2025</time> - Present
+                            </span>
+                            <span class="location">
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                Lebanon
+                            </span>
+                        </header>
                         <ul class="timeline-details">
                             <li>Define and document business and technical requirements by working closely with clients, stakeholders, and engineering teams</li>
                             <li>Lead stakeholder communication, aligning expectations on scope, timelines, risks, and deliverables</li>
@@ -106,17 +246,23 @@
                             <li>Prepare, validate, and maintain Project Implementation Plans (PIP)</li>
                         </ul>
                     </div>
-                </div>
+                </article>
 
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
+                <article class="timeline-item" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true"></div>
                     <div class="timeline-content">
-                        <div class="timeline-header">
+                        <header class="timeline-header">
                             <h3>Software Engineer</h3>
                             <span class="company">inmind.ai</span>
-                            <span class="date"><i class="fas fa-calendar"></i> Aug 2021 - Present</span>
-                            <span class="location"><i class="fas fa-map-marker-alt"></i> Lebanon</span>
-                        </div>
+                            <span class="date">
+                                <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                                <time datetime="2021-08">Aug 2021</time> - Present
+                            </span>
+                            <span class="location">
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                Lebanon
+                            </span>
+                        </header>
                         <ul class="timeline-details">
                             <li>Develop flexible and reusable backend code to support team delivery goals</li>
                             <li>Execute backend tasks within project scope with structured problem-solving</li>
@@ -125,17 +271,23 @@
                             <li>Balance speed and quality in coding tasks based on team priorities</li>
                         </ul>
                     </div>
-                </div>
+                </article>
 
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
+                <article class="timeline-item" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true"></div>
                     <div class="timeline-content">
-                        <div class="timeline-header">
+                        <header class="timeline-header">
                             <h3>Software Engineer</h3>
                             <span class="company">BMW AG (Innovation LAB)</span>
-                            <span class="date"><i class="fas fa-calendar"></i> Jan 2021 - Jul 2021</span>
-                            <span class="location"><i class="fas fa-map-marker-alt"></i> Germany</span>
-                        </div>
+                            <span class="date">
+                                <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                                <time datetime="2021-01">Jan 2021</time> - <time datetime="2021-07">Jul 2021</time>
+                            </span>
+                            <span class="location">
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                Germany
+                            </span>
+                        </header>
                         <ul class="timeline-details">
                             <li>Research and develop new Computer Vision applications</li>
                             <li>Develop and maintain high-quality Object-Oriented Backend RESTful APIs</li>
@@ -144,169 +296,181 @@
                             <li>Write clean, efficient, and well-documented code</li>
                         </ul>
                     </div>
-                </div>
+                </article>
 
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
+                <article class="timeline-item" role="listitem">
+                    <div class="timeline-marker" aria-hidden="true"></div>
                     <div class="timeline-content">
-                        <div class="timeline-header">
+                        <header class="timeline-header">
                             <h3>IT Officer</h3>
                             <span class="company">Dorcas/Tabitha</span>
-                            <span class="date"><i class="fas fa-calendar"></i> Jul 2016 - Jul 2021</span>
-                            <span class="location"><i class="fas fa-map-marker-alt"></i> Lebanon</span>
-                        </div>
+                            <span class="date">
+                                <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                                <time datetime="2016-07">Jul 2016</time> - <time datetime="2021-07">Jul 2021</time>
+                            </span>
+                            <span class="location">
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                Lebanon
+                            </span>
+                        </header>
                         <ul class="timeline-details">
                             <li>IT technical services for Dorcas's offices</li>
                             <li>Development and maintenance of databases</li>
                             <li>Create, update and maintain KOBO questionnaires</li>
                         </ul>
                     </div>
-                </div>
+                </article>
             </div>
         </section>
 
         <!-- Skills Section -->
-        <section id="skills">
-            <h2>Technical Skills</h2>
+        <section id="skills" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Technical Skills</h2>
             <div class="skills-container">
-                <div class="skill-category">
-                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">C++</span>
-                        <span class="skill-tag">Java</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">C</span>
-                        <span class="skill-tag">.NET</span>
-                    </div>
-                </div>
+                <article class="skill-category">
+                    <h3><i class="fas fa-code" aria-hidden="true"></i> Programming Languages</h3>
+                    <ul class="skill-tags" role="list" aria-label="Programming languages">
+                        <li class="skill-tag"><span>Python</span></li>
+                        <li class="skill-tag"><span>C++</span></li>
+                        <li class="skill-tag"><span>Java</span></li>
+                        <li class="skill-tag"><span>JavaScript</span></li>
+                        <li class="skill-tag"><span>C</span></li>
+                        <li class="skill-tag"><span>.NET</span></li>
+                    </ul>
+                </article>
 
-                <div class="skill-category">
-                    <h3><i class="fas fa-brain"></i> AI/ML & Computer Vision</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">TensorFlow</span>
-                        <span class="skill-tag">PyTorch</span>
-                        <span class="skill-tag">OpenCV</span>
-                        <span class="skill-tag">Computer Vision</span>
-                        <span class="skill-tag">Machine Learning</span>
-                    </div>
-                </div>
+                <article class="skill-category">
+                    <h3><i class="fas fa-brain" aria-hidden="true"></i> AI/ML & Computer Vision</h3>
+                    <ul class="skill-tags" role="list" aria-label="AI and Machine Learning skills">
+                        <li class="skill-tag"><span>TensorFlow</span></li>
+                        <li class="skill-tag"><span>PyTorch</span></li>
+                        <li class="skill-tag"><span>OpenCV</span></li>
+                        <li class="skill-tag"><span>Computer Vision</span></li>
+                        <li class="skill-tag"><span>Machine Learning</span></li>
+                    </ul>
+                </article>
 
-                <div class="skill-category">
-                    <h3><i class="fas fa-database"></i> Database & Backend</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">RESTful APIs</span>
-                        <span class="skill-tag">OOP</span>
-                    </div>
-                </div>
+                <article class="skill-category">
+                    <h3><i class="fas fa-database" aria-hidden="true"></i> Database & Backend</h3>
+                    <ul class="skill-tags" role="list" aria-label="Database and backend skills">
+                        <li class="skill-tag"><span>SQL</span></li>
+                        <li class="skill-tag"><span>RESTful APIs</span></li>
+                        <li class="skill-tag"><span>OOP</span></li>
+                    </ul>
+                </article>
 
-                <div class="skill-category">
-                    <h3><i class="fas fa-globe"></i> Web Development</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">HTML</span>
-                        <span class="skill-tag">CSS</span>
-                    </div>
-                </div>
+                <article class="skill-category">
+                    <h3><i class="fas fa-globe" aria-hidden="true"></i> Web Development</h3>
+                    <ul class="skill-tags" role="list" aria-label="Web development skills">
+                        <li class="skill-tag"><span>HTML</span></li>
+                        <li class="skill-tag"><span>CSS</span></li>
+                    </ul>
+                </article>
 
-                <div class="skill-category">
-                    <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Azure DevOps</span>
-                        <span class="skill-tag">Microsoft Project</span>
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">MS Office</span>
-                        <span class="skill-tag">Visio</span>
-                    </div>
-                </div>
+                <article class="skill-category">
+                    <h3><i class="fas fa-tools" aria-hidden="true"></i> Tools & Platforms</h3>
+                    <ul class="skill-tags" role="list" aria-label="Tools and platforms">
+                        <li class="skill-tag"><span>Azure DevOps</span></li>
+                        <li class="skill-tag"><span>Microsoft Project</span></li>
+                        <li class="skill-tag"><span>Git</span></li>
+                        <li class="skill-tag"><span>Docker</span></li>
+                        <li class="skill-tag"><span>MS Office</span></li>
+                        <li class="skill-tag"><span>Visio</span></li>
+                    </ul>
+                </article>
 
-                <div class="skill-category">
-                    <h3><i class="fas fa-language"></i> Languages</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Arabic (Native)</span>
-                        <span class="skill-tag">English (Fluent)</span>
-                        <span class="skill-tag">French (Fluent)</span>
-                    </div>
-                </div>
+                <article class="skill-category">
+                    <h3><i class="fas fa-language" aria-hidden="true"></i> Languages</h3>
+                    <ul class="skill-tags" role="list" aria-label="Spoken languages">
+                        <li class="skill-tag"><span>Arabic (Native)</span></li>
+                        <li class="skill-tag"><span>English (Fluent)</span></li>
+                        <li class="skill-tag"><span>French (Fluent)</span></li>
+                    </ul>
+                </article>
             </div>
         </section>
 
         <!-- Education Section -->
-        <section id="education">
-            <h2>Education & Certifications</h2>
+        <section id="education" aria-labelledby="education-heading">
+            <h2 id="education-heading">Education & Certifications</h2>
             <div class="education-grid">
-                <div class="education-card">
-                    <div class="education-icon"><i class="fas fa-graduation-cap"></i></div>
+                <article class="education-card">
+                    <div class="education-icon" aria-hidden="true"><i class="fas fa-graduation-cap"></i></div>
                     <h3>Computer and Communications Engineering</h3>
                     <p class="education-school">Antonine University</p>
                     <p class="education-detail">Software Engineering and Networks</p>
-                    <span class="education-year">2023</span>
-                </div>
+                    <time class="education-year" datetime="2023">2023</time>
+                </article>
 
-                <div class="education-card">
-                    <div class="education-icon"><i class="fas fa-school"></i></div>
+                <article class="education-card">
+                    <div class="education-icon" aria-hidden="true"><i class="fas fa-school"></i></div>
                     <h3>Lebanese Baccalaureate Part II</h3>
                     <p class="education-school">Daughters of Charity School</p>
                     <p class="education-detail">GS Section</p>
-                    <span class="education-year">2016</span>
-                </div>
+                    <time class="education-year" datetime="2016">2016</time>
+                </article>
             </div>
 
-            <h3 class="certifications-title">Certifications</h3>
-            <div class="certifications-grid">
-                <div class="cert-card">
-                    <i class="fas fa-certificate"></i>
+            <h3 class="certifications-title" id="certifications-heading">Certifications</h3>
+            <div class="certifications-grid" role="list" aria-labelledby="certifications-heading">
+                <article class="cert-card" role="listitem">
+                    <i class="fas fa-certificate" aria-hidden="true"></i>
                     <div>
                         <h4>CCNA: Scaling Networks</h4>
-                        <span>2021</span>
+                        <time datetime="2021">2021</time>
                     </div>
-                </div>
-                <div class="cert-card">
-                    <i class="fas fa-certificate"></i>
+                </article>
+                <article class="cert-card" role="listitem">
+                    <i class="fas fa-certificate" aria-hidden="true"></i>
                     <div>
                         <h4>CCNA: Routing and Switching Essentials</h4>
-                        <span>2018</span>
+                        <time datetime="2018">2018</time>
                     </div>
-                </div>
-                <div class="cert-card">
-                    <i class="fas fa-certificate"></i>
+                </article>
+                <article class="cert-card" role="listitem">
+                    <i class="fas fa-certificate" aria-hidden="true"></i>
                     <div>
                         <h4>CCNA: Introduction to Networks</h4>
-                        <span>2017</span>
+                        <time datetime="2017">2017</time>
                     </div>
-                </div>
+                </article>
             </div>
         </section>
 
         <!-- Contact Section -->
-        <section id="contact">
-            <h2>Get In Touch</h2>
-            <p class="contact-intro">I'm always open to discussing new opportunities, projects, or collaborations.</p>
+        <section id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Get In Touch</h2>
+            <p class="contact-intro">I'm always open to discussing new opportunities, projects, or collaborations. Let's connect and create something amazing together.</p>
             <div class="contact-cards">
-                <a href="mailto:eliohanna2017@outlook.com" class="contact-card">
-                    <i class="fas fa-envelope"></i>
+                <a href="mailto:eliohanna2017@outlook.com" class="contact-card" aria-label="Send email to eliohanna2017@outlook.com">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
                     <h3>Email</h3>
                     <p>eliohanna2017@outlook.com</p>
                 </a>
-                <a href="https://linkedin.com/in/elio-hanna" target="_blank" rel="noopener" class="contact-card">
-                    <i class="fab fa-linkedin"></i>
+                <a href="https://linkedin.com/in/elio-hanna" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="Visit LinkedIn profile (opens in new tab)">
+                    <i class="fab fa-linkedin" aria-hidden="true"></i>
                     <h3>LinkedIn</h3>
-                    <p>elio-hanna</p>
+                    <p>linkedin.com/in/elio-hanna</p>
                 </a>
-                <a href="https://github.com/Elio-hanna" target="_blank" rel="noopener" class="contact-card">
-                    <i class="fab fa-github"></i>
+                <a href="https://github.com/Elio-hanna" target="_blank" rel="noopener noreferrer" class="contact-card" aria-label="Visit GitHub profile (opens in new tab)">
+                    <i class="fab fa-github" aria-hidden="true"></i>
                     <h3>GitHub</h3>
-                    <p>Elio-hanna</p>
+                    <p>github.com/Elio-hanna</p>
                 </a>
             </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Elio Hanna. All rights reserved.</p>
+    <footer role="contentinfo">
+        <p>&copy; <span id="current-year">2026</span> Elio Hanna. All rights reserved.</p>
     </footer>
 
+    <!-- Main JavaScript -->
     <script src="js/main.js"></script>
+
+    <!-- Dynamic Year Update -->
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>
